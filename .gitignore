@@ -1,0 +1,41 @@
+# Build artifacts & compiled binaries
+build/
+dist/
+*.obj
+*.res
+*.lib
+*.exp
+*.pdb
+*.exe
+*.zip
+*.dll
+*.ini
+
+# Bundled libVLC binaries (fetch with: python setup_libvlc.py)
+libvlc/
+
+# Local config & virtual environments
+.config/
+.venv/
+__pycache__/
+*.pyc
+
+# Legacy Python prototype files (kept locally, excluded from C11 repo)
+/fluent_player/
+/installer/
+/tests/
+/main.py
+/requirements.txt
+/build_exe.py
+/build_icon.py
+/build_installer.py
+/file_version_info.txt
+/FluentPlayer.spec
+/Saisei.spec
+/run.bat
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
